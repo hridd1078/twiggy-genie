@@ -1,44 +1,36 @@
-﻿# Twiggy Genie
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Order food from any AI assistant, over MCP.
+## Getting Started
 
-Twiggy Genie is built for the AccioJobs / India AI Open challenge (Round 2).
-It has three pieces:
+First, run the development server:
 
-1. **Commerce backend** - restaurants, menus, carts, orders, and an
-   order-status simulator, seeded from the provided dataset
-   (120 restaurants, 3,000 dishes).
-2. **MCP server** - a remote Streamable HTTP MCP server with per-user
-   bearer-token auth, exposing tools like `search_restaurants`, `get_menu`,
-   `add_to_cart`, `preview_order`, `place_order`, `track_order`, and
-   `cancel_order`.
-3. **Genie** - Twiggy's own web agent that orders through the same MCP
-   tools, with visible tool calls and a live cart.
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-Guardrails (allergens, diet, budget confirmation, ignoring instructions
-hidden in restaurant data) are enforced in code, not just in the prompt.
-`place_order` requires a valid confirmation ID from `preview_order`.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Status
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-- [ ] Commerce API
-- [ ] MCP server
-- [ ] Genie web agent
-- [ ] Guardrails
-- [ ] Evals (25+ intents)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Setup
+## Learn More
 
-Coming soon.
+To learn more about Next.js, take a look at the following resources:
 
-## Environment variables
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-See `.env.example` (coming soon).
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Test logins
+## Deploy on Vercel
 
-Coming soon.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-## AI usage log
-
-- 
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
